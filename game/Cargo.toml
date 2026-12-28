@@ -1,0 +1,23 @@
+[package]
+name = "local-roguelike"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = { version = "0.20", default-features = false, features = [
+    "bevy_winit",
+    "bevy_render",
+    "bevy_core_pipeline",
+    "bevy_pbr",
+    "bevy_ui",
+    "bevy_text",
+    "bevy_asset",
+    "bevy_state",
+    "default_font",
+    "tonemapping_luts",
+] }
+rand = "0.8"
+
+# Ускоряем работу игры даже в обычном cargo run (без --release)
+[profile.dev.package."*"]
+opt-level = 3

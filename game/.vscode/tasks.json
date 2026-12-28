@@ -4,7 +4,7 @@
         {
             "label": "Build and Run 3D Dungeon",
             "type": "shell",
-            "command": "& 'C:\\Users\\29448431\\Documents\\w64devkit\\bin\\g++.exe' src/*.cpp -o dungeon.exe -I'C:\\Users\\29448431\\Documents\\raylib\\include' -L'C:\\Users\\29448431\\Documents\\raylib\\lib' -lraylibdll -lopengl32 -lgdi32 -lwinmm ; .\\dungeon.exe",
+            "command": "& '..\\w64devkit\\bin\\g++.exe' src/*.cpp -o dungeon.exe -I'..\\raylib\\include' -L'..\\Documents\\raylib\\lib' -lraylibdll -lopengl32 -lgdi32 -lwinmm ; .\\dungeon.exe",
             "group": {
                 "kind": "build",
                 "isDefault": true

@@ -5,7 +5,7 @@
 # !CAUTION! Thats small AI-slop game! Dont swear.
 
 # Sources:
-raylib, w64devkit
+bevy
 
 Thanks guys, very cool!
 
@@ -14,6 +14,6 @@ Thanks guys, very cool!
 # !ВНИМАНИЕ! Это небольшая ИИ-слоп игра! Не надо ругаться.
 
 # Источники:
-raylib, w64devkit
+bevy
 
 Спасибо ребята, очень круто!
