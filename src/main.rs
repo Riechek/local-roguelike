@@ -16,6 +16,7 @@ fn main() {
         .msaa_4x()
         .resizable()
         .build();
+
     rl.set_target_fps(60);
 
     let mut world = GameWorld::new();
@@ -29,22 +30,33 @@ fn main() {
     );
     let mut cam_angle = 0.0f32;
     let mut cursor_world_pos = Vector3::zero();
+    let start = std::time::Instant::now();
 
     while !rl.window_should_close() {
         let dt = rl.get_frame_time().min(0.05);
+        let time = start.elapsed().as_secs_f32();
 
         if world.state == GameState::ClassSelect {
-            let mut chosen = HeroClass::Warrior; let mut picked = false;
+            let mut chosen = HeroClass::Warrior;
+            let mut picked = false;
             if rl.is_key_pressed(KeyboardKey::KEY_ONE) { chosen = HeroClass::Warrior; picked = true; }
             if rl.is_key_pressed(KeyboardKey::KEY_TWO) { chosen = HeroClass::Mage; picked = true; }
             if rl.is_key_pressed(KeyboardKey::KEY_THREE) { chosen = HeroClass::Assassin; picked = true; }
             if rl.is_key_pressed(KeyboardKey::KEY_FOUR) { chosen = HeroClass::Ranger; picked = true; }
             if rl.is_key_pressed(KeyboardKey::KEY_FIVE) { chosen = HeroClass::Berserker; picked = true; }
-            if picked { init_player_class(&mut world.player, chosen); generate_dungeon_floor(&mut world); world.state = GameState::Playing; }
+            if picked {
+                init_player_class(&mut world.player, chosen);
+                generate_dungeon_floor(&mut world);
+                world.state = GameState::Playing;
+            }
         } else if world.state == GameState::Playing {
             if rl.is_key_down(KeyboardKey::KEY_Q) { cam_angle -= 2.2 * dt; }
             if rl.is_key_down(KeyboardKey::KEY_E) { cam_angle += 2.2 * dt; }
-            camera.position = Vector3::new(world.player.pos.x + cam_angle.sin() * 16.0, world.player.pos.y + 17.0, world.player.pos.z + cam_angle.cos() * 16.0);
+            camera.position = Vector3::new(
+                world.player.pos.x + cam_angle.sin() * 16.0,
+                world.player.pos.y + 17.0,
+                world.player.pos.z + cam_angle.cos() * 16.0,
+            );
             camera.target = Vector3::new(world.player.pos.x, world.player.pos.y + 1.0, world.player.pos.z);
             let ray = rl.get_screen_to_world_ray(rl.get_mouse_position(), camera);
             if ray.direction.y.abs() > 0.001 {
@@ -58,11 +70,18 @@ fn main() {
             if rl.is_key_pressed(KeyboardKey::KEY_TWO) { idx = 1; }
             if rl.is_key_pressed(KeyboardKey::KEY_THREE) { idx = 2; }
             if idx != -1 {
-                if let Some(up) = world.current_upgrades.get(idx as usize) { apply_upgrade(&mut world.player, up.id); }
-                world.floor_level += 1; generate_dungeon_floor(&mut world); world.state = GameState::Playing;
+                if let Some(up) = world.current_upgrades.get(idx as usize) {
+                    apply_upgrade(&mut world.player, up.id);
+                }
+                world.floor_level += 1;
+                generate_dungeon_floor(&mut world);
+                world.state = GameState::Playing;
             }
         } else if world.state == GameState::GameOver && rl.is_key_pressed(KeyboardKey::KEY_R) {
-            world.floor_level = 1; world.particles.clear(); world.texts.clear(); world.state = GameState::ClassSelect;
+            world.floor_level = 1;
+            world.particles.clear();
+            world.texts.clear();
+            world.state = GameState::ClassSelect;
         }
 
         if world.screen_shake > 0.0 {
@@ -82,9 +101,10 @@ fn main() {
         let biome = get_biome_theme(world.floor_level);
         let mut d = rl.begin_drawing(&thread);
         d.clear_background(biome.fog_color);
+
         if world.state != GameState::ClassSelect {
-            draw_game_world(&mut d, &world, camera, cursor_world_pos);
+            draw_game_world(&mut d, &world, camera, cursor_world_pos, time);
         }
-        draw_game_ui(&mut d, &world, &screen_texts);
+        draw_game_ui(&mut d, &world, camera, &screen_texts);
     }
 }
