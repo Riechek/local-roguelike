@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{FF826812-A53B-3395-9E62-34F3B725C53A}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\CMakeOptions.txt;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\AddIfFlagCompiles.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\CompilerFlags.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\EnumOption.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\ParseConfigHeader.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\Uninstall.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeDependentOption.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeRCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCommon.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckFlagCommonConfig.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\CMakeOptions.txt;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\AddIfFlagCompiles.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\CompilerFlags.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\EnumOption.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\ParseConfigHeader.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\Uninstall.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeDependentOption.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeRCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCommon.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckFlagCommonConfig.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\CMakeOptions.txt;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\AddIfFlagCompiles.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\CompilerFlags.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\EnumOption.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\ParseConfigHeader.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\Uninstall.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeDependentOption.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeRCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCommon.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckFlagCommonConfig.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\CMakeOptions.txt;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\AddIfFlagCompiles.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\CompilerFlags.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\EnumOption.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\ParseConfigHeader.cmake;C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\cmake\Uninstall.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeCXXCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeRCCompiler.cmake;Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\4.5.1\CMakeSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCXXInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeCommonLanguageInclude.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeDependentOption.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeLanguageInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeRCInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\CheckCSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\CMakeCommonCompilerMacros.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Compiler\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCXXLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CMakeCommonLinkerInformation.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCommon.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckCompilerFlag.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckFlagCommonConfig.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Internal\CheckSourceCompiles.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Linker\MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Linker\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-C.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC-CXX.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows-MSVC.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake;Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\ZERO_CHECK.vcxproj">
+      <Project>{446EA1DF-E859-3FE7-AD98-F29097323711}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\raylib\external\glfw\src\glfw.vcxproj">
+      <Project>{FF7843AB-B7FC-38F6-9C33-5652DC116551}</Project>
+      <Name>glfw</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\raylib\raylib.vcxproj">
+      <Project>{67BA1306-8586-341A-941F-647845B4C7E7}</Project>
+      <Name>raylib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

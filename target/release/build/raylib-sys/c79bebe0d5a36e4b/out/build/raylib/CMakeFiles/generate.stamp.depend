@@ -1,0 +1,19 @@
+# CMake generation dependency list for this directory.
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/CompileDefinitions.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/GlfwImport.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/InstallConfigurations.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/JoinPaths.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/LibraryConfigurations.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/LibraryPathToLinkerFlags.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/PackConfigurations.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/PopulateConfigVariablesLocally.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake/raylib-config-version.cmake
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/raylib.pc.in
+C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/CMakeLists.txt
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CPack.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CPackComponent.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindOpenGL.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindPackageMessage.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/GNUInstallDirs.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Templates/CPackConfig.cmake.in

@@ -1,0 +1,10 @@
+^Y:\PROJECTS\APPLICATIONS\LOCAL-ROGUELIKE\GAME\TARGET\DEBUG\BUILD\RAYLIB-SYS\27A03AB67017ED52\OUT\BUILD\CMAKEFILES\8B97B563CF6B154B96FB9A3F24E93EBA\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

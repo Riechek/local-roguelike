@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/cmake_install.cmake",
+		"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/cmake_install.cmake",
+		"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/cmake_install.cmake",
+		"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

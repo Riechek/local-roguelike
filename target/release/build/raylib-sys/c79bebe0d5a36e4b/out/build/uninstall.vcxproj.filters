@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\cf1b1f3c95e578f74e9715aaac71284c\uninstall.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\riech2\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\raylib-sys-5.5.1\raylib\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\CMakeFiles\uninstall" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7BB69BD6-7510-336D-B46B-9F23742A9B2A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

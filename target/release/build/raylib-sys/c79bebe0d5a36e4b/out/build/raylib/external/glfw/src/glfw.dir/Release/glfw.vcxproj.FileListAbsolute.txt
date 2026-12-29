@@ -1,0 +1,1 @@
+Y:\Projects\APPLICATIONS\local-roguelike\target\release\build\raylib-sys\c79bebe0d5a36e4b\out\build\raylib\external\glfw\src\glfw.dir\Release\glfw.lib

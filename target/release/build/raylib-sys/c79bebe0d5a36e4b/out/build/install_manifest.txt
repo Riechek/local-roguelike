@@ -1,0 +1,7 @@
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/lib/raylib.lib
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/include/raylib.h
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/include/rlgl.h
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/include/raymath.h
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/lib/pkgconfig/raylib.pc
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/lib/cmake/raylib/raylib-config-version.cmake
+Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/lib/cmake/raylib/raylib-config.cmake

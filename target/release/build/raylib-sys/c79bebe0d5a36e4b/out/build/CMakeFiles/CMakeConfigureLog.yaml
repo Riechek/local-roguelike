@@ -1,0 +1,1660 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/"
+    found: "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+      ENV{INCLUDE}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\atlmfc\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\cppwinrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: -nologo;-MD;-Brepro;-W0
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:41.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.60
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/4.5.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/lld-link.com"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/lld-link.exe"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/lld-link"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.com"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.exe"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.com"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.exe"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "Y:/Projects/Kotlin/kotlinc/bin/lld-link.com"
+      - "Y:/Projects/Kotlin/kotlinc/bin/lld-link.exe"
+      - "Y:/Projects/Kotlin/kotlinc/bin/lld-link"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link"
+      - "Y:/Projects/PortableGit/cmd/lld-link.com"
+      - "Y:/Projects/PortableGit/cmd/lld-link.exe"
+      - "Y:/Projects/PortableGit/cmd/lld-link"
+      - "C:/Users/riech2/.cargo/bin/lld-link.com"
+      - "C:/Users/riech2/.cargo/bin/lld-link.exe"
+      - "C:/Users/riech2/.cargo/bin/lld-link"
+      - "Y:/Projects/Python-3.15.3/Scripts/lld-link.com"
+      - "Y:/Projects/Python-3.15.3/Scripts/lld-link.exe"
+      - "Y:/Projects/Python-3.15.3/Scripts/lld-link"
+      - "Y:/Projects/Python-3.15.3/lld-link.com"
+      - "Y:/Projects/Python-3.15.3/lld-link.exe"
+      - "Y:/Projects/Python-3.15.3/lld-link"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/riech2/.dotnet/tools/lld-link.com"
+      - "C:/Users/riech2/.dotnet/tools/lld-link.exe"
+      - "C:/Users/riech2/.dotnet/tools/lld-link"
+      - "Y:/Projects/Microsoft VS Code/bin/lld-link.com"
+      - "Y:/Projects/Microsoft VS Code/bin/lld-link.exe"
+      - "Y:/Projects/Microsoft VS Code/bin/lld-link"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/lld-link.com"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/lld-link.exe"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/lld-link"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/lld-link.com"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/lld-link.exe"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/lld-link"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.com"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.exe"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/mt.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/mt.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/"
+    found: "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+      ENV{INCLUDE}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\atlmfc\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\cppwinrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\shared"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: -nologo;-MD;-Brepro;-W0
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:44.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.47
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/4.5.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/lld-link"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/lld-link.com"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/lld-link.exe"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/lld-link"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.com"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.exe"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.com"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.exe"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "Y:/Projects/Kotlin/kotlinc/bin/lld-link.com"
+      - "Y:/Projects/Kotlin/kotlinc/bin/lld-link.exe"
+      - "Y:/Projects/Kotlin/kotlinc/bin/lld-link"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link"
+      - "Y:/Projects/PortableGit/cmd/lld-link.com"
+      - "Y:/Projects/PortableGit/cmd/lld-link.exe"
+      - "Y:/Projects/PortableGit/cmd/lld-link"
+      - "C:/Users/riech2/.cargo/bin/lld-link.com"
+      - "C:/Users/riech2/.cargo/bin/lld-link.exe"
+      - "C:/Users/riech2/.cargo/bin/lld-link"
+      - "Y:/Projects/Python-3.15.3/Scripts/lld-link.com"
+      - "Y:/Projects/Python-3.15.3/Scripts/lld-link.exe"
+      - "Y:/Projects/Python-3.15.3/Scripts/lld-link"
+      - "Y:/Projects/Python-3.15.3/lld-link.com"
+      - "Y:/Projects/Python-3.15.3/lld-link.exe"
+      - "Y:/Projects/Python-3.15.3/lld-link"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/riech2/.dotnet/tools/lld-link.com"
+      - "C:/Users/riech2/.dotnet/tools/lld-link.exe"
+      - "C:/Users/riech2/.dotnet/tools/lld-link"
+      - "Y:/Projects/Microsoft VS Code/bin/lld-link.com"
+      - "Y:/Projects/Microsoft VS Code/bin/lld-link.exe"
+      - "Y:/Projects/Microsoft VS Code/bin/lld-link"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/lld-link.com"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/lld-link.exe"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/lld-link"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/lld-link.com"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/lld-link.exe"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/lld-link"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.com"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link.exe"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys/c79bebe0d5a36e4b\\out"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:596 (enable_language)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:569 (__windows_compiler_msvc_enable_rc)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "Y:/Projects/Kotlin/kotlinc/bin/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "Y:/Projects/PortableGit/cmd/"
+      - "C:/Users/riech2/.cargo/bin/"
+      - "Y:/Projects/Python-3.15.3/Scripts/"
+      - "Y:/Projects/Python-3.15.3/"
+      - "C:/Users/riech2/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/riech2/.dotnet/tools/"
+      - "Y:/Projects/Microsoft VS Code/bin/"
+      - "Y:/Projects/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/riech2/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/riech2/AppData/Roaming/fnm/aliases/default/"
+      - "C:/Users/riech2/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/riech2/AppData/Local/Programs/Ollama/"
+      - "C:/Users/riech2/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/sbin/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/bin/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/sbin/"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/rc.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x64/rc.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
+        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.cargo\\bin"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "Y:\\Projects\\Kotlin\\kotlinc\\bin"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "Y:\\Projects\\Python-3.15.3\\Scripts\\"
+        - "Y:\\Projects\\Python-3.15.3\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "Y:\\Projects\\Microsoft VS Code\\bin"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\riech2\\AppData\\Roaming\\fnm\\aliases\\default"
+        - "C:\\Users\\riech2\\AppData\\Local\\GitHubDesktop\\bin"
+        - "Y:\\Projects\\PortableGit\\cmd"
+        - "C:\\Users\\riech2\\.dotnet\\tools"
+        - "C:\\Users\\riech2\\AppData\\Local\\Programs\\Ollama"
+        - "c:\\Users\\riech2\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "Y:\\Projects\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\bin"
+      CMAKE_INSTALL_PREFIX: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit"
+        - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6d29e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:49.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\cmTC_6d29e.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_6d29e.dir\\Debug\\\\" /Fd"cmTC_6d29e.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\cmTC_6d29e.exe" /INCREMENTAL /ILK:"cmTC_6d29e.dir\\Debug\\cmTC_6d29e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.lib" /MACHINE:X64  /machine:x64 cmTC_6d29e.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_6d29e.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\cmTC_6d29e.exe
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\cmTC_6d29e.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\cmTC_6d29e.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.49
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\cmTC_6d29e.exe" /INCREMENTAL /ILK:"cmTC_6d29e.dir\\Debug\\cmTC_6d29e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.lib" /MACHINE:X64  /machine:x64 cmTC_6d29e.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.52.37032.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e75a8.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:51.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\cmTC_e75a8.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e75a8.dir\\Debug\\\\" /Fd"cmTC_e75a8.dir\\Debug\\vc145.pdb" /external:W0 /TP /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\cmTC_e75a8.exe" /INCREMENTAL /ILK:"cmTC_e75a8.dir\\Debug\\cmTC_e75a8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.lib" /MACHINE:X64  /machine:x64 cmTC_e75a8.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_e75a8.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\cmTC_e75a8.exe
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\cmTC_e75a8.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\cmTC_e75a8.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.56
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\cmTC_e75a8.exe" /INCREMENTAL /ILK:"cmTC_e75a8.dir\\Debug\\cmTC_e75a8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.lib" /MACHINE:X64  /machine:x64 cmTC_e75a8.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.52.37032.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "cmake/AddIfFlagCompiles.cmake:3 (CHECK_C_COMPILER_FLAG)"
+      - "cmake/CompilerFlags.cmake:5 (add_if_flag_compiles)"
+      - "CMakeLists.txt:34 (include)"
+    checks:
+      - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
+    directories:
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-qtuzcb"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-qtuzcb"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake"
+    buildResult:
+      variable: "COMPILER_HAS_THOSE_TOGGLES"
+      cached: true
+      stdout: |
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-qtuzcb'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f189d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:56.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_f189d.dir\\Debug\\cmTC_f189d.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_f189d.dir\\Debug\\cmTC_f189d.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_f189d.dir\\Debug\\cmTC_f189d.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D COMPILER_HAS_THOSE_TOGGLES /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f189d.dir\\Debug\\\\" /Fd"cmTC_f189d.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Werror=pointer-arith "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\src.c"
+        cl : ╨║╨╛╨╝╨░╨╜╨┤╨╜╨░╤П ╤Б╤В╤А╨╛╨║╨░  error D8021: ╨╜╨╡╨┤╨╛╨┐╤Г╤Б╤В╨╕╨╝╤Л╨╣ ╤З╨╕╤Б╨╗╨╛╨▓╨╛╨╣ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В "/Werror=pointer-arith" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
+          cl : ╨║╨╛╨╝╨░╨╜╨┤╨╜╨░╤П ╤Б╤В╤А╨╛╨║╨░  error D8021: ╨╜╨╡╨┤╨╛╨┐╤Г╤Б╤В╨╕╨╝╤Л╨╣ ╤З╨╕╤Б╨╗╨╛╨▓╨╛╨╣ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В "/Werror=pointer-arith" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 1
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.95
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sh293k"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sh293k"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake;C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sh293k'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c41e1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:59.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_c41e1.dir\\Debug\\cmTC_c41e1.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_c41e1.dir\\Debug\\cmTC_c41e1.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_c41e1.dir\\Debug\\cmTC_c41e1.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c41e1.dir\\Debug\\\\" /Fd"cmTC_c41e1.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\src.c"
+          src.c
+        Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
+          Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 1
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.81
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake;C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7e412.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:27:02.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_7e412.dir\\Debug\\cmTC_7e412.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_7e412.dir\\Debug\\cmTC_7e412.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_7e412.dir\\Debug\\cmTC_7e412.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_7e412.dir\\Debug\\\\" /Fd"cmTC_7e412.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\Debug\\cmTC_7e412.exe" /INCREMENTAL /ILK:"cmTC_7e412.dir\\Debug\\cmTC_7e412.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l/Debug/cmTC_7e412.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l/Debug/cmTC_7e412.lib" /MACHINE:X64  /machine:x64 cmTC_7e412.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 1
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.98
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/cmake;C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_1998b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:27:05.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_1998b.dir\\Debug\\cmTC_1998b.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_1998b.dir\\Debug\\cmTC_1998b.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_1998b.dir\\Debug\\cmTC_1998b.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_1998b.dir\\Debug\\\\" /Fd"cmTC_1998b.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\Debug\\cmTC_1998b.exe" /INCREMENTAL /ILK:"cmTC_1998b.dir\\Debug\\cmTC_1998b.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai/Debug/cmTC_1998b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai/Debug/cmTC_1998b.lib" /MACHINE:X64  /machine:x64 cmTC_1998b.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 1
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.00
+        
+      exitCode: 1
+...
