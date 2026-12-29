@@ -258,7 +258,7 @@
       <UseUtf8Encoding>Always</UseUtf8Encoding>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -271,7 +271,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
       <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
-Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -284,7 +284,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
       <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
-Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -297,7 +297,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
       <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
-Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib/external/glfw/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone

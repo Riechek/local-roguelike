@@ -1,6 +1,6 @@
 ^Y:\PROJECTS\APPLICATIONS\LOCAL-ROGUELIKE\TARGET\RELEASE\BUILD\RAYLIB-SYS\C79BEBE0D5A36E4B\OUT\BUILD\CMAKEFILES\CF1B1F3C95E578F74E9715AAAC71284C\GENERATE.STAMP.RULE
 setlocal
-Y:\Projects\APPLICATIONS\local-roguelike\w64devkit\bin\cmake.exe -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib.slnx
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/riech2/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib -BY:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/raylib.slnx
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

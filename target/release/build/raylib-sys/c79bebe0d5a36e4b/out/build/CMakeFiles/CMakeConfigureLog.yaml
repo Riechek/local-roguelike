@@ -4,18 +4,18 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
       The system is: Windows - 10.0.19045 - AMD64
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:2 (project)"
     mode: "file"
     variable: "src_in"
@@ -31,8 +31,8 @@ events:
     names:
       - "CMakeCCompilerId.c.in"
     candidate_directories:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/"
-    found: "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
@@ -41,7 +41,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -96,9 +95,9 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
@@ -109,9 +108,9 @@ events:
       The output was:
       0
       ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:41.
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:40:57.
       
-      ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.3.1-msvc1\\CompilerIdC\\CompilerIdC.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       PrepareForBuild:
         ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
         ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
@@ -124,7 +123,7 @@ events:
         CMakeCCompilerId.c
       Link:
         C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
-        CompilerIdC.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.exe
+        CompilerIdC.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.3.1-msvc1\\CompilerIdC\\CompilerIdC.exe
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
         :VCEnd
@@ -132,13 +131,13 @@ events:
       FinalizeBuildStatus:
         ╨д╨░╨╣╨╗ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
         ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
-      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.3.1-msvc1\\CompilerIdC\\CompilerIdC.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       
       ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
           ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
           ╨Ю╤И╨╕╨▒╨╛╨║: 0
       
-      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.60
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.34
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -146,15 +145,15 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
       
       The C compiler identification is MSVC, found in:
-        Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/4.5.1/CompilerIdC/CompilerIdC.exe
+        Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/4.3.1-msvc1/CompilerIdC/CompilerIdC.exe
       
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "_CMAKE_TOOL_WITH_PATH"
@@ -175,7 +174,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -214,7 +212,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -261,10 +258,10 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "_CMAKE_TOOL_WITH_PATH"
@@ -285,7 +282,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -329,9 +325,6 @@ events:
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.com"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.exe"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.com"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.exe"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
@@ -422,7 +415,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -469,8 +461,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_LINKER"
@@ -491,7 +483,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -530,7 +521,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -577,8 +567,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_MT"
@@ -599,7 +589,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -641,7 +630,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -688,8 +676,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_AR"
@@ -710,7 +698,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -749,7 +736,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -796,11 +782,11 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:2 (project)"
     mode: "file"
     variable: "src_in"
@@ -816,8 +802,8 @@ events:
     names:
       - "CMakeCXXCompilerId.cpp.in"
     candidate_directories:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/"
-    found: "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
         - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64"
@@ -826,7 +812,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -881,9 +866,9 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
@@ -894,9 +879,9 @@ events:
       The output was:
       0
       ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:44.
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:00.
       
-      ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.3.1-msvc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       PrepareForBuild:
         ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
         ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
@@ -909,7 +894,7 @@ events:
         CMakeCXXCompilerId.cpp
       Link:
         C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
-        CompilerIdCXX.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.exe
+        CompilerIdCXX.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.3.1-msvc1\\CompilerIdCXX\\CompilerIdCXX.exe
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
         :VCEnd
@@ -917,13 +902,13 @@ events:
       FinalizeBuildStatus:
         ╨д╨░╨╣╨╗ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
         ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
-      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\4.3.1-msvc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       
       ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
           ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
           ╨Ю╤И╨╕╨▒╨╛╨║: 0
       
-      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.47
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.34
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -931,15 +916,15 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
       
       The CXX compiler identification is MSVC, found in:
-        Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/4.5.1/CompilerIdCXX/CompilerIdCXX.exe
+        Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/4.3.1-msvc1/CompilerIdCXX/CompilerIdCXX.exe
       
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "_CMAKE_TOOL_WITH_PATH"
@@ -960,7 +945,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -1004,9 +988,6 @@ events:
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.com"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link.exe"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/lld-link"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.com"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link.exe"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/lld-link"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
@@ -1097,7 +1078,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -1144,11 +1124,11 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:596 (enable_language)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:569 (__windows_compiler_msvc_enable_rc)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeCInformation.cmake:48 (include)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:596 (enable_language)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:569 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake:48 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_RC_COMPILER"
@@ -1169,7 +1149,6 @@ events:
       - "C:/Program Files (x86)/Windows Kits/10/bin/x64/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/"
       - "C:/Users/riech2/.rustup/toolchains/stable-x86_64-pc-windows-msvc/lib/rustlib/x86_64-pc-windows-msvc/lib/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Windows/System32/"
       - "C:/Windows/"
@@ -1203,9 +1182,9 @@ events:
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/bin/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/sbin/"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/bin/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/sbin/"
       - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/"
@@ -1223,7 +1202,6 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\x64"
         - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release"
         - "C:\\Users\\riech2\\.rustup\\toolchains\\stable-x86_64-pc-windows-msvc\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib"
-        - "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\WINDOWS\\system32"
         - "C:\\WINDOWS"
@@ -1270,19 +1248,19 @@ events:
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
-        - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit"
+        - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake"
         - "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out"
   -
     kind: "try_compile-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo"
-      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo"
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sin97y"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sin97y"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
@@ -1290,52 +1268,51 @@ events:
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
     buildResult:
       variable: "CMAKE_C_ABI_COMPILED"
-      cached: false
+      cached: true
       stdout: |
-        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo'
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sin97y'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6d29e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_5e1bc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:49.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:02.
         
-        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\cmTC_6d29e.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sin97y\\cmTC_5e1bc.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sin97y\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_5e1bc.dir\\Debug\\cmTC_5e1bc.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_5e1bc.dir\\Debug\\cmTC_5e1bc.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_5e1bc.dir\\Debug\\cmTC_5e1bc.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_6d29e.dir\\Debug\\\\" /Fd"cmTC_6d29e.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_5e1bc.dir\\Debug\\\\" /Fd"cmTC_5e1bc.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\cmTC_6d29e.exe" /INCREMENTAL /ILK:"cmTC_6d29e.dir\\Debug\\cmTC_6d29e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.lib" /MACHINE:X64  /machine:x64 cmTC_6d29e.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_6d29e.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\cmTC_6d29e.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sin97y\\Debug\\cmTC_5e1bc.exe" /INCREMENTAL /ILK:"cmTC_5e1bc.dir\\Debug\\cmTC_5e1bc.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sin97y/Debug/cmTC_5e1bc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sin97y/Debug/cmTC_5e1bc.lib" /MACHINE:X64  /machine:x64 cmTC_5e1bc.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_5e1bc.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sin97y\\Debug\\cmTC_5e1bc.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_6d29e.dir\\Debug\\cmTC_6d29e.tlog\\cmTC_6d29e.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\cmTC_6d29e.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_5e1bc.dir\\Debug\\cmTC_5e1bc.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_5e1bc.dir\\Debug\\cmTC_5e1bc.tlog\\cmTC_5e1bc.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sin97y\\cmTC_5e1bc.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.49
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.33
         
       exitCode: 0
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ajk8mo\\Debug\\cmTC_6d29e.exe" /INCREMENTAL /ILK:"cmTC_6d29e.dir\\Debug\\cmTC_6d29e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ajk8mo/Debug/cmTC_6d29e.lib" /MACHINE:X64  /machine:x64 cmTC_6d29e.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
-        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe
         implicit libs: []
         implicit objs: []
         implicit dirs: []
@@ -1345,9 +1322,9 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe" "-v"
@@ -1356,14 +1333,14 @@ events:
   -
     kind: "try_compile-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1"
-      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1"
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-2e5rmr"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-2e5rmr"
     cmakeVariables:
       CMAKE_CXX_FLAGS: " -nologo -MD -Brepro -W0"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -1372,52 +1349,51 @@ events:
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
-      cached: false
+      cached: true
       stdout: |
-        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1'
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-2e5rmr'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e75a8.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a329f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:51.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:04.
         
-        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\cmTC_e75a8.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2e5rmr\\cmTC_a329f.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2e5rmr\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_a329f.dir\\Debug\\cmTC_a329f.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_a329f.dir\\Debug\\cmTC_a329f.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_a329f.dir\\Debug\\cmTC_a329f.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e75a8.dir\\Debug\\\\" /Fd"cmTC_e75a8.dir\\Debug\\vc145.pdb" /external:W0 /TP /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\w64devkit\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a329f.dir\\Debug\\\\" /Fd"cmTC_a329f.dir\\Debug\\vc145.pdb" /external:W0 /TP /errorReport:queue  -Brepro "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\cmTC_e75a8.exe" /INCREMENTAL /ILK:"cmTC_e75a8.dir\\Debug\\cmTC_e75a8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.lib" /MACHINE:X64  /machine:x64 cmTC_e75a8.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_e75a8.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\cmTC_e75a8.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2e5rmr\\Debug\\cmTC_a329f.exe" /INCREMENTAL /ILK:"cmTC_a329f.dir\\Debug\\cmTC_a329f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-2e5rmr/Debug/cmTC_a329f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-2e5rmr/Debug/cmTC_a329f.lib" /MACHINE:X64  /machine:x64 cmTC_a329f.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_a329f.vcxproj -> Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2e5rmr\\Debug\\cmTC_a329f.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_e75a8.dir\\Debug\\cmTC_e75a8.tlog\\cmTC_e75a8.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\cmTC_e75a8.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_a329f.dir\\Debug\\cmTC_a329f.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_a329f.dir\\Debug\\cmTC_a329f.tlog\\cmTC_a329f.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2e5rmr\\cmTC_a329f.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.56
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.39
         
       exitCode: 0
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-so2fg1\\Debug\\cmTC_e75a8.exe" /INCREMENTAL /ILK:"cmTC_e75a8.dir\\Debug\\cmTC_e75a8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-so2fg1/Debug/cmTC_e75a8.lib" /MACHINE:X64  /machine:x64 cmTC_e75a8.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
-        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe
         implicit libs: []
         implicit objs: []
         implicit dirs: []
@@ -1427,9 +1403,9 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:2 (project)"
     message: |
       Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe" "-v"
@@ -1438,17 +1414,17 @@ events:
   -
     kind: "try_compile-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
       - "cmake/AddIfFlagCompiles.cmake:3 (CHECK_C_COMPILER_FLAG)"
       - "cmake/CompilerFlags.cmake:5 (add_if_flag_compiles)"
       - "CMakeLists.txt:34 (include)"
     checks:
       - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
     directories:
-      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-qtuzcb"
-      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-qtuzcb"
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-kih312"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-kih312"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
@@ -1459,50 +1435,50 @@ events:
       variable: "COMPILER_HAS_THOSE_TOGGLES"
       cached: true
       stdout: |
-        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-qtuzcb'
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-kih312'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f189d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d5e77.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:56.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:07.
         
-        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\cmTC_d5e77.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_f189d.dir\\Debug\\cmTC_f189d.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_d5e77.dir\\Debug\\cmTC_d5e77.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_f189d.dir\\Debug\\cmTC_f189d.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_f189d.dir\\Debug\\cmTC_f189d.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_d5e77.dir\\Debug\\cmTC_d5e77.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_d5e77.dir\\Debug\\cmTC_d5e77.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D COMPILER_HAS_THOSE_TOGGLES /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f189d.dir\\Debug\\\\" /Fd"cmTC_f189d.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Werror=pointer-arith "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\src.c"
-        cl : ╨║╨╛╨╝╨░╨╜╨┤╨╜╨░╤П ╤Б╤В╤А╨╛╨║╨░  error D8021: ╨╜╨╡╨┤╨╛╨┐╤Г╤Б╤В╨╕╨╝╤Л╨╣ ╤З╨╕╤Б╨╗╨╛╨▓╨╛╨╣ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В "/Werror=pointer-arith" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D COMPILER_HAS_THOSE_TOGGLES /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d5e77.dir\\Debug\\\\" /Fd"cmTC_d5e77.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro -Werror=pointer-arith "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\src.c"
+        cl : ╨║╨╛╨╝╨░╨╜╨┤╨╜╨░╤П ╤Б╤В╤А╨╛╨║╨░  error D8021: ╨╜╨╡╨┤╨╛╨┐╤Г╤Б╤В╨╕╨╝╤Л╨╣ ╤З╨╕╤Б╨╗╨╛╨▓╨╛╨╣ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В "/Werror=pointer-arith" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\cmTC_d5e77.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\cmTC_d5e77.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\cmTC_d5e77.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
-          cl : ╨║╨╛╨╝╨░╨╜╨┤╨╜╨░╤П ╤Б╤В╤А╨╛╨║╨░  error D8021: ╨╜╨╡╨┤╨╛╨┐╤Г╤Б╤В╨╕╨╝╤Л╨╣ ╤З╨╕╤Б╨╗╨╛╨▓╨╛╨╣ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В "/Werror=pointer-arith" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qtuzcb\\cmTC_f189d.vcxproj]
+          cl : ╨║╨╛╨╝╨░╨╜╨┤╨╜╨░╤П ╤Б╤В╤А╨╛╨║╨░  error D8021: ╨╜╨╡╨┤╨╛╨┐╤Г╤Б╤В╨╕╨╝╤Л╨╣ ╤З╨╕╤Б╨╗╨╛╨▓╨╛╨╣ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В "/Werror=pointer-arith" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kih312\\cmTC_d5e77.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 1
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.95
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.74
         
       exitCode: 1
   -
     kind: "try_compile-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
       - "src/external/glfw/CMakeLists.txt:60 (find_package)"
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sh293k"
-      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sh293k"
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-74zxfh"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-74zxfh"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
@@ -1513,50 +1489,50 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-sh293k'
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-74zxfh'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c41e1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_341e3.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:26:59.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:09.
         
-        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\cmTC_341e3.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_c41e1.dir\\Debug\\cmTC_c41e1.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_341e3.dir\\Debug\\cmTC_341e3.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_c41e1.dir\\Debug\\cmTC_c41e1.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_c41e1.dir\\Debug\\cmTC_c41e1.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_341e3.dir\\Debug\\cmTC_341e3.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_341e3.dir\\Debug\\cmTC_341e3.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c41e1.dir\\Debug\\\\" /Fd"cmTC_c41e1.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\src.c"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_341e3.dir\\Debug\\\\" /Fd"cmTC_341e3.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\src.c"
           src.c
-        Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\cmTC_341e3.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\cmTC_341e3.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\cmTC_341e3.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
-          Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sh293k\\cmTC_c41e1.vcxproj]
+          Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\src.c(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-74zxfh\\cmTC_341e3.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 1
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.81
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.73
         
       exitCode: 1
   -
     kind: "try_compile-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:175 (check_library_exists)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:238 (_threads_check_lib)"
       - "src/external/glfw/CMakeLists.txt:60 (find_package)"
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l"
-      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l"
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-jy8h8y"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-jy8h8y"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
@@ -1567,52 +1543,52 @@ events:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l'
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-jy8h8y'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7e412.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_80245.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:27:02.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:10.
         
-        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\cmTC_80245.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_7e412.dir\\Debug\\cmTC_7e412.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_80245.dir\\Debug\\cmTC_80245.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_7e412.dir\\Debug\\cmTC_7e412.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_7e412.dir\\Debug\\cmTC_7e412.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_80245.dir\\Debug\\cmTC_80245.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_80245.dir\\Debug\\cmTC_80245.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_7e412.dir\\Debug\\\\" /Fd"cmTC_7e412.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\CheckFunctionExists.c"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_80245.dir\\Debug\\\\" /Fd"cmTC_80245.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\CheckFunctionExists.c"
           CheckFunctionExists.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\Debug\\cmTC_7e412.exe" /INCREMENTAL /ILK:"cmTC_7e412.dir\\Debug\\cmTC_7e412.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l/Debug/cmTC_7e412.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-ble68l/Debug/cmTC_7e412.lib" /MACHINE:X64  /machine:x64 cmTC_7e412.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\Debug\\cmTC_80245.exe" /INCREMENTAL /ILK:"cmTC_80245.dir\\Debug\\cmTC_80245.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-jy8h8y/Debug/cmTC_80245.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-jy8h8y/Debug/cmTC_80245.lib" /MACHINE:X64  /machine:x64 cmTC_80245.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\cmTC_80245.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\cmTC_80245.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\cmTC_80245.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
-          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ble68l\\cmTC_7e412.vcxproj]
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jy8h8y\\cmTC_80245.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 1
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.98
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.04
         
       exitCode: 1
   -
     kind: "try_compile-v1"
     backtrace:
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:175 (check_library_exists)"
-      - "Y:/Projects/APPLICATIONS/local-roguelike/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:239 (_threads_check_lib)"
       - "src/external/glfw/CMakeLists.txt:60 (find_package)"
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai"
-      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai"
+      source: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-spvela"
+      binary: "Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-spvela"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: " -nologo -MD -Brepro -W0"
@@ -1623,38 +1599,38 @@ events:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai'
+        Change Dir: 'Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-spvela'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_1998b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_50286.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.2-1.26607.2+b9476667e ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 19:27:05.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 29.12.2026 20:41:12.
         
-        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\cmTC_50286.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_1998b.dir\\Debug\\cmTC_1998b.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_50286.dir\\Debug\\cmTC_50286.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_1998b.dir\\Debug\\cmTC_1998b.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_1998b.dir\\Debug\\cmTC_1998b.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_50286.dir\\Debug\\cmTC_50286.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_50286.dir\\Debug\\cmTC_50286.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_1998b.dir\\Debug\\\\" /Fd"cmTC_1998b.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\CheckFunctionExists.c"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /nologo /W0 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_50286.dir\\Debug\\\\" /Fd"cmTC_50286.dir\\Debug\\vc145.pdb" /external:W0 /TC /errorReport:queue  -Brepro "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\CheckFunctionExists.c"
           CheckFunctionExists.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\Debug\\cmTC_1998b.exe" /INCREMENTAL /ILK:"cmTC_1998b.dir\\Debug\\cmTC_1998b.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai/Debug/cmTC_1998b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-wtguai/Debug/cmTC_1998b.lib" /MACHINE:X64  /machine:x64 cmTC_1998b.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\Debug\\cmTC_50286.exe" /INCREMENTAL /ILK:"cmTC_50286.dir\\Debug\\cmTC_50286.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-spvela/Debug/cmTC_50286.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"Y:/Projects/APPLICATIONS/local-roguelike/target/release/build/raylib-sys/c79bebe0d5a36e4b/out/build/CMakeFiles/CMakeScratch/TryCompile-spvela/Debug/cmTC_50286.lib" /MACHINE:X64  /machine:x64 cmTC_50286.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\cmTC_50286.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\cmTC_50286.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\cmTC_50286.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
-          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wtguai\\cmTC_1998b.vcxproj]
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [Y:\\Projects\\APPLICATIONS\\local-roguelike\\target\\release\\build\\raylib-sys\\c79bebe0d5a36e4b\\out\\build\\CMakeFiles\\CMakeScratch\\TryCompile-spvela\\cmTC_50286.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 1
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.00
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.06
         
       exitCode: 1
 ...
